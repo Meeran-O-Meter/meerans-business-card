@@ -977,226 +977,298 @@
 		)
 	)
 	(junction
-		(at 54.61 58.42)
+		(at 77.47 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "379e9922-3734-451c-a0e4-68f2fd8c6765")
+		(uuid "3020fcfb-a689-4f1d-8728-07592b74e3b6")
 	)
 	(junction
-		(at 90.17 60.96)
+		(at 63.5 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5c2acd3c-820f-4f2f-a572-92af56045ef2")
+		(uuid "8a935283-84db-4bd5-8d17-8fda27c26fdf")
 	)
 	(junction
-		(at 63.5 78.74)
+		(at 63.5 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6f76ec5e-18ba-4a31-a893-f3ff66fcfb5d")
+		(uuid "a5c310c6-0603-4ca9-8442-b52d8fbc350d")
 	)
 	(wire
 		(pts
-			(xy 54.61 58.42) (xy 52.07 58.42)
+			(xy 63.5 67.31) (xy 63.5 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0028cef9-22be-4b8e-a3be-fb2e0084f586")
+		(uuid "1209b022-4d3c-43cf-84d3-f6c49c583c54")
 	)
 	(wire
 		(pts
-			(xy 58.42 38.1) (xy 90.17 38.1)
+			(xy 63.5 50.8) (xy 63.5 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "030404f8-12af-4131-8c6f-7b792f72edb7")
+		(uuid "1480cc60-2342-4333-851f-8c6bbc5e12a4")
 	)
 	(wire
 		(pts
-			(xy 60.96 59.69) (xy 63.5 59.69)
+			(xy 53.34 50.8) (xy 53.34 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2b0cfdb1-ea04-46fc-9ed7-ad791f524a3a")
+		(uuid "31160b37-4d26-49a8-8f61-4af1ca638a44")
 	)
 	(wire
 		(pts
-			(xy 90.17 71.12) (xy 90.17 60.96)
+			(xy 63.5 50.8) (xy 53.34 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2b736e2a-a403-44c9-b11a-b903cf7efef4")
+		(uuid "34512058-b4dc-4b55-b80f-bde389233fb4")
 	)
 	(wire
 		(pts
-			(xy 55.88 60.96) (xy 55.88 58.42)
+			(xy 63.5 48.26) (xy 55.88 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5612b03d-02f9-44bb-9271-326424300111")
+		(uuid "40a2d668-2449-432c-9995-2fb025ef607d")
 	)
 	(wire
 		(pts
-			(xy 58.42 45.72) (xy 58.42 38.1)
+			(xy 55.88 40.64) (xy 55.88 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5be15a68-d03b-4abd-94e0-a1681134fe8e")
+		(uuid "524a7c9c-900f-4bc2-8640-18428f6a3ef8")
 	)
 	(wire
 		(pts
-			(xy 60.96 50.8) (xy 60.96 44.45)
+			(xy 77.47 50.8) (xy 63.5 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "65bdad88-7135-49cb-9478-dd51037d0285")
+		(uuid "64420a8e-eab9-4633-832c-41dda956a237")
 	)
 	(wire
 		(pts
-			(xy 60.96 53.34) (xy 60.96 59.69)
+			(xy 63.5 73.66) (xy 77.47 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6e7b83cd-dc4d-4b83-a212-0c7bc1fced71")
+		(uuid "7506fbc5-41c8-404d-848e-96d83d10b771")
 	)
 	(wire
 		(pts
-			(xy 54.61 58.42) (xy 54.61 63.5)
+			(xy 77.47 31.75) (xy 77.47 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77dc0d11-92ef-439e-bedb-a80dab77f44c")
+		(uuid "7a73d0e1-a07b-40b3-b840-0f8214bdbc76")
 	)
 	(wire
 		(pts
-			(xy 52.07 78.74) (xy 63.5 78.74)
+			(xy 53.34 48.26) (xy 52.07 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "82a4fb51-8737-4531-a87b-aa1b979cbae7")
+		(uuid "91507211-dbbd-4344-b0df-2e598d133fd7")
 	)
 	(wire
 		(pts
-			(xy 90.17 38.1) (xy 90.17 60.96)
+			(xy 52.07 50.8) (xy 52.07 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "91ad63a4-448b-4c8f-b4db-d498d9f0f20f")
+		(uuid "9ff0ec9d-e76d-478a-89e6-732a870efd84")
 	)
 	(wire
 		(pts
-			(xy 63.5 78.74) (xy 90.17 78.74)
+			(xy 52.07 31.75) (xy 77.47 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a159a9af-fce6-45a7-87c8-3a7f77a5a441")
+		(uuid "a7eea77d-deb3-431b-83bc-e59b18d28f1c")
 	)
 	(wire
 		(pts
-			(xy 52.07 50.8) (xy 60.96 50.8)
+			(xy 52.07 73.66) (xy 63.5 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b5414aa6-6296-464f-a2f2-7369a8e862e3")
+		(uuid "add88c45-05d1-4619-ac2c-4e7f95313107")
 	)
 	(wire
 		(pts
-			(xy 52.07 78.74) (xy 52.07 60.96)
+			(xy 52.07 35.56) (xy 52.07 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bee66faf-090e-432a-9e7e-7b68a59e80e9")
+		(uuid "b1e27c34-ba77-4cf7-b135-2c62ae699ffe")
 	)
 	(wire
 		(pts
-			(xy 60.96 44.45) (xy 63.5 44.45)
+			(xy 55.88 43.18) (xy 52.07 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c7be5168-943d-43b2-812a-639e29793671")
+		(uuid "bc3223a8-97a3-417b-8260-4b3acf92d5d5")
 	)
 	(wire
 		(pts
-			(xy 55.88 58.42) (xy 54.61 58.42)
+			(xy 55.88 48.26) (xy 55.88 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cce580d8-fb67-4ff8-8272-3e73929e7a81")
+		(uuid "c119935c-bf3e-4ab0-9fa7-b85dded70a7b")
 	)
 	(wire
 		(pts
-			(xy 52.07 53.34) (xy 60.96 53.34)
+			(xy 55.88 33.02) (xy 63.5 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e0521b8f-a9be-44f8-90b6-b163eb50dd96")
+		(uuid "c36e1ec3-016c-44cd-ac58-9a52ec2ddcad")
 	)
 	(wire
 		(pts
-			(xy 55.88 60.96) (xy 90.17 60.96)
+			(xy 52.07 40.64) (xy 55.88 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e4aa1b52-0657-4c08-9702-5fee98dc2fb6")
+		(uuid "e70e3aa2-89e0-4e6f-b3fd-e38b3b68eadb")
 	)
 	(wire
 		(pts
-			(xy 52.07 45.72) (xy 58.42 45.72)
+			(xy 77.47 73.66) (xy 77.47 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e62895c3-ca9a-4332-bf0c-52571a4a1aeb")
+		(uuid "fc7c8620-a555-4ac1-a729-0fc1200a088b")
 	)
-	(wire
-		(pts
-			(xy 63.5 63.5) (xy 54.61 63.5)
+	(symbol
+		(lib_id "NFC:NFC_Antenna_25x48mm")
+		(at 63.5 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cd45ad1-4418-46ce-ae4f-c6cc50090521")
+		(property "Reference" "AE1"
+			(at 66.04 39.3318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(property "Value" "NFC_Antenna_25x48mm"
+			(at 66.04 41.8718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
-		(uuid "f8ebdbb3-3fb8-45cc-9a74-da2b7ac9270b")
+		(property "Footprint" "NFC:NFC_Antenna_25x48mm"
+			(at 63.5 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "25 x 48 mm NFC antenna etched into the PCB copper"
+			(at 63.5 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfb21392-4ad5-4f41-ae76-62c83361501f")
+		)
+		(pin "2"
+			(uuid "ee694191-33a4-47b7-b424-dba891c99808")
+		)
+		(instances
+			(project "NFC-business-card-PCB"
+				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
+					(reference "AE1")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "NFC:NT3H2111W0FHKH")
-		(at 41.91 53.34 0)
+		(at 41.91 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1205,9 +1277,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "406ae02a-fa05-4cf7-af73-422b9af0a0b9")
+		(uuid "34fe157c-934c-4eba-b390-e60a2a9af2dd")
 		(property "Reference" "U1"
-			(at 41.91 38.1 0)
+			(at 41.91 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1217,7 +1289,7 @@
 			)
 		)
 		(property "Value" "NT3H2111W0FHKH"
-			(at 41.91 40.64 0)
+			(at 41.91 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1227,7 +1299,7 @@
 			)
 		)
 		(property "Footprint" "NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm"
-			(at 41.91 53.34 0)
+			(at 41.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1238,7 +1310,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/NT3H2111_2211.pdf"
-			(at 41.91 53.34 0)
+			(at 41.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1249,7 +1321,7 @@
 			)
 		)
 		(property "Description" "NTAG I2C plus 1K: NFC Forum Type 2 tag with I2C interface and energy harvesting, XQFN-8 1.6x1.6mm"
-			(at 41.91 53.34 0)
+			(at 41.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1260,7 +1332,7 @@
 			)
 		)
 		(property "Manufacturer" "NXP"
-			(at 41.91 53.34 0)
+			(at 41.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1271,7 +1343,7 @@
 			)
 		)
 		(property "MPN" "NT3H2111W0FHKH"
-			(at 41.91 53.34 0)
+			(at 41.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1282,7 +1354,7 @@
 			)
 		)
 		(property "LCSC" "C710403"
-			(at 41.91 53.34 0)
+			(at 41.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1293,7 +1365,7 @@
 			)
 		)
 		(property "Source" "Symbol and 3D model based on SnapMagic (snapeda.com), CC BY-SA 4.0 with Design Exception 1.0"
-			(at 41.91 53.34 0)
+			(at 41.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1303,29 +1375,29 @@
 				)
 			)
 		)
-		(pin "7"
-			(uuid "0f7aa5b2-a524-4a31-847d-881da7c26eba")
-		)
-		(pin "6"
-			(uuid "59968953-ac09-459d-ac40-c49bfce2a44c")
-		)
-		(pin "8"
-			(uuid "cb825ce8-7cb8-435b-87b6-d8841f8f17b3")
-		)
 		(pin "4"
-			(uuid "d5a6bb37-83e2-4ab2-a04a-e306aff38bde")
-		)
-		(pin "3"
-			(uuid "3cfd4fad-b3c1-4170-a4f5-6dc70e59c502")
-		)
-		(pin "2"
-			(uuid "06290e5a-1eb4-4821-bae1-f4baefcfd09f")
-		)
-		(pin "1"
-			(uuid "59c0be62-91a1-4c2e-a585-379d2897832f")
+			(uuid "fa6721a4-4211-4dea-84f2-9037e9671558")
 		)
 		(pin "5"
-			(uuid "5a6e70fe-1ec9-4185-8781-6fbe64beb5b4")
+			(uuid "8943b75d-788a-477d-b693-ac6025c3dd3b")
+		)
+		(pin "6"
+			(uuid "74fd123c-bdd8-4870-8959-205118881d32")
+		)
+		(pin "7"
+			(uuid "146cb576-56ff-4a53-acb0-c56b81e259a7")
+		)
+		(pin "8"
+			(uuid "370762b8-8feb-4d6c-bca9-d380201f5b25")
+		)
+		(pin "2"
+			(uuid "3c0084d5-95c8-4653-a154-3814e1f12780")
+		)
+		(pin "1"
+			(uuid "f0935cfc-9bba-4b34-a2e6-2d446da38fb1")
+		)
+		(pin "3"
+			(uuid "c12ee506-2452-449c-9967-cddbb0712425")
 		)
 		(instances
 			(project "NFC-business-card-PCB"
@@ -1337,101 +1409,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 63.5 67.31 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5acac21c-e939-4c00-95a6-bc23a16d5486")
-		(property "Reference" "D1"
-			(at 67.31 67.6274 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 67.31 70.1674 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 63.5 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 63.5 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c1fa48e2-7325-40d6-afd3-5bbe4fd2cfb6")
-		)
-		(pin "1"
-			(uuid "8ab1a7e7-c2cf-48c5-88e5-8def5949e707")
-		)
-		(instances
-			(project "NFC-business-card-PCB"
-				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 90.17 74.93 0)
+		(at 77.47 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1440,9 +1419,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "71c06a93-662c-4bd3-a630-c7f02fe8ca76")
+		(uuid "5e54debc-0cd7-4d3d-8888-a3279d5d8875")
 		(property "Reference" "C1"
-			(at 93.98 73.6599 0)
+			(at 81.28 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1452,8 +1431,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220N"
-			(at 93.98 76.1999 0)
+		(property "Value" "220n"
+			(at 81.28 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1464,7 +1443,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 91.1352 78.74 0)
+			(at 78.4352 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1475,7 +1454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 74.93 0)
+			(at 77.47 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1486,7 +1465,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 90.17 74.93 0)
+			(at 77.47 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1496,11 +1475,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "15f999b2-1712-4c5e-a2cb-b5f4767733df")
-		)
 		(pin "1"
-			(uuid "c5103b3d-5a01-4f66-a51f-a0fd6438cb70")
+			(uuid "f615cd90-9d73-4124-b454-4637a83140be")
+		)
+		(pin "2"
+			(uuid "e30234f0-d4f4-408d-b5f7-6858652d79b2")
 		)
 		(instances
 			(project "NFC-business-card-PCB"
@@ -1512,8 +1491,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 63.5 74.93 0)
+		(lib_id "Device:LED")
+		(at 63.5 55.88 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1522,9 +1501,102 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a478e900-965a-45aa-9584-349848890464")
+		(uuid "f9687212-a975-4dff-948d-e9449aa97686")
+		(property "Reference" "D1"
+			(at 67.31 56.1974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 67.31 58.7374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 63.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 63.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 63.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "45aa8726-7ea5-455a-b1f8-85d843509f16")
+		)
+		(pin "1"
+			(uuid "4c05f748-c3e5-49b5-a673-153daeea81d9")
+		)
+		(instances
+			(project "NFC-business-card-PCB"
+				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 63.5 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa2b1f3a-7aaf-4ce0-9eb1-e67b2c62923d")
 		(property "Reference" "R1"
-			(at 66.04 73.6599 0)
+			(at 66.04 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1535,7 +1607,7 @@
 			)
 		)
 		(property "Value" "47"
-			(at 66.04 76.1999 0)
+			(at 66.04 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1546,7 +1618,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 61.722 74.93 90)
+			(at 61.722 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1557,7 +1629,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 74.93 0)
+			(at 63.5 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1568,7 +1640,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 63.5 74.93 0)
+			(at 63.5 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1579,97 +1651,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "de59e237-0e76-4147-9ad6-721dbd3ce4b7")
+			(uuid "89f2e2f2-4c0d-4c95-81ed-4355a756848f")
 		)
 		(pin "2"
-			(uuid "c41b0145-b7e8-4d4a-a1c4-9580bbf8be51")
+			(uuid "6c6ead31-562e-4b13-bdce-f242f3f3fc52")
 		)
 		(instances
 			(project "NFC-business-card-PCB"
 				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
 					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "NFC:NFC_Antenna_25x48mm")
-		(at 63.5 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cee94dbc-6ebf-4aac-b0bb-4987c3194485")
-		(property "Reference" "AE1"
-			(at 66.04 50.7618 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "NFC_Antenna_25x48mm"
-			(at 66.04 53.3018 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "NFC:NFC_Antenna_25x48mm"
-			(at 63.5 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "25 x 48 mm NFC antenna etched into the PCB copper"
-			(at 63.5 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5197a3bd-5f48-4e9b-b041-40473b42a031")
-		)
-		(pin "2"
-			(uuid "c4e0307a-6c40-4ed0-94fd-94ea04c43958")
-		)
-		(instances
-			(project "NFC-business-card-PCB"
-				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
-					(reference "AE1")
 					(unit 1)
 				)
 			)
