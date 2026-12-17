@@ -4,7 +4,7 @@
 
 Fun? Exhilarating? Gah, I can't begin to describe how fun this was. Granted, I was following a guide from Advent, but damn! I feel like a mysterious veil was lifted from the idea of making hardware.
 
-This is my first ever hardware project in HC: A NFC business card. It consists of just 6 components, but I took a lot of time learning and designing this. 
+This is my first ever hardware project in Hack Club: A NFC business card. It consists of just 6 components, but I took a lot of time learning and designing this. 
 I learned a lot, from learning how to use KiCad, to assigning footprints, and even tracing routes/vias. I could go on and on.
 
 ## Schematics
@@ -16,8 +16,9 @@ I learned a lot, from learning how to use KiCad, to assigning footprints, and ev
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/70e3d8f5-f107-40bb-8ab4-d3889c946336" />
 
 ## 3D View
-<img width="991" height="606" alt="image" src="https://github.com/user-attachments/assets/a2b45510-2f49-4c4e-8ce1-50969334cfc2" />
-<img width="991" height="606" alt="image" src="https://github.com/user-attachments/assets/5b88488a-297d-454a-b07b-a1a00fc148b8" />
+<img width="1050" height="620" alt="image" src="https://github.com/user-attachments/assets/81e8915b-de2e-40aa-9748-464977ed40d5" />
+<img width="1050" height="620" alt="image" src="https://github.com/user-attachments/assets/c3b06211-783c-4afa-ac9c-4748a5d301cf" />
+
 
 My design personally has 3 main things:
 1. QR codes for my github and whatsapp
