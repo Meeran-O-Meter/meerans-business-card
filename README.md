@@ -25,16 +25,16 @@ My design personally has 3 main things:
 3. Brainrot quotes of what runs through my mind everyday! Duh
 
 ## I used:
--KiCad for image conversion of pngs to footprints
--KiCad for Schematics
--KiCad for PCB Designing
--KiC--Come on man, you know by this point
--Pinterest for img sourcing
--HackClub for their logo
--Imagination for my touching words
--https://www.qrcode-monkey.com/ for my QR Code generating
+-KiCad for image conversion of pngs to footprints <br>
+-KiCad for Schematics<br>
+-KiCad for PCB Designing<br>
+-KiC--Come on man, you know by this point<br>
+-Pinterest for img sourcing<br>
+-HackClub for their logo<br>
+-Imagination for my touching words<br>
+-https://www.qrcode-monkey.com/ for my QR Code generating<br>
 -JLCPCB for my BOM estimates
-
+<br>
 
 
 That's it. See ya in the next one.
