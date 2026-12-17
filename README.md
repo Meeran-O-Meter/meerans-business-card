@@ -33,7 +33,7 @@ My design personally has 3 main things:
 -HackClub for their logo<br>
 -Imagination for my touching words<br>
 -https://www.qrcode-monkey.com/ for my QR Code generating<br>
--JLCPCB for my BOM estimates
+-JLCPCB for the final design
 <br>
 
 
